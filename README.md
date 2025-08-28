@@ -85,7 +85,7 @@ The SQL file includes the following analyses:
 
 2.Open the Spotify Queries.sql file in pgAdmin / SQL client
 
-3.Run queries step by step after creating the database and table
+3.Run queries step by step after creating the database and table and importing data from attached CSV file
 
 
 ## Future Improvements
